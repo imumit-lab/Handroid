@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Sol içe bakan ok -->
+    <path
+        android:fillColor="#0B0F0E"
+        android:pathData="M21,51.5h11.5l-4.5,-4.5 3.8,-3.8L42.3,54 31.8,64.5 28,60.7l4.5,-4.5H21z" />
+
+    <!-- Sağ içe bakan ok -->
+    <path
+        android:fillColor="#0B0F0E"
+        android:pathData="M87,56.5H75.5l4.5,4.5 -3.8,3.8L65.7,54 76.2,43.5 80,47.3l-4.5,4.5H87z" />
+
+    <!-- Film karesi -->
+    <path
+        android:fillColor="#0B0F0E"
+        android:pathData="M41,37h26c3.3,0 6,2.7 6,6v22c0,3.3 -2.7,6 -6,6H41c-3.3,0 -6,-2.7 -6,-6V43c0,-3.3 2.7,-6 6,-6zM41,41v3.5h4V41h-4zM48.5,41v3.5h4V41h-4zM56,41v3.5h4V41h-4zM63.5,41v3.5h4V41h-4zM41,63.5V67h4v-3.5h-4zM48.5,63.5V67h4v-3.5h-4zM56,63.5V67h4v-3.5h-4zM63.5,63.5V67h4v-3.5h-4z" />
+
+    <!-- Oynat üçgeni -->
+    <path
+        android:fillColor="#117A66"
+        android:pathData="M50.5,48.5L60,54l-9.5,5.5z" />
+</vector>
